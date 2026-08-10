@@ -1,0 +1,31 @@
+{
+  "name": "code-collapser",
+  "displayName": "Code Collapser",
+  "description": "Zwijanie komentarzy wielolinijkowych oraz wszystkiego w pliku",
+  "version": "1.0.0",
+  "publisher": "user",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:code-collapser.foldComments",
+    "onCommand:code-collapser.foldEverything",
+    "onLanguage:csharp"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "code-collapser.foldComments",
+        "title": "Collapse: Toggle All Comments (1+ lines)"
+      },
+      {
+        "command": "code-collapser.foldEverything",
+        "title": "Collapse: Fold Everything Possible"
+      }
+    ]
+  }
+}
