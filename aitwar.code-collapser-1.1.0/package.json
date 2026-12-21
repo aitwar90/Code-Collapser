@@ -1,8 +1,9 @@
+
 {
   "name": "code-collapser",
   "displayName": "Code Collapser",
-  "description": "Zwijanie komentarzy wielolinijkowych oraz wszystkiego w pliku",
-  "version": "1.0.0",
+  "description": "Zwijanie komentarzy, dokumentacji XML, regionów i struktury kodu C#.",
+  "version": "1.1.0",
   "publisher": "user",
   "engines": {
     "vscode": "^1.60.0"
@@ -20,7 +21,7 @@
     "commands": [
       {
         "command": "code-collapser.foldComments",
-        "title": "Collapse: Toggle All Comments (1+ lines)"
+        "title": "Collapse: Fold All Comments"
       },
       {
         "command": "code-collapser.foldEverything",
@@ -29,3 +30,4 @@
     ]
   }
 }
+

@@ -2,7 +2,7 @@
 set -e
 
 TARGET_DIR="$HOME/.vscode-oss/extensions"
-FOLDER_NAME="aitwar.code-collapser-1.0.0"
+FOLDER_NAME="aitwar.code-collapser-1.1.0"
 
 mkdir -p "$TARGET_DIR"
 
