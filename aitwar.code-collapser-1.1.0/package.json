@@ -3,7 +3,7 @@
   "name": "code-collapser",
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "aitwar",
   "icon": "ico/neonicon_mini.png",
   "repository": {
