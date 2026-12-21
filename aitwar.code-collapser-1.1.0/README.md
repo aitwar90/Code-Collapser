@@ -1,20 +1,35 @@
 <p align="center">
-  <img src="ico/neonicon_mini_128.png" width="128" height="128" alt="Code Collapser icon">
-</p><h1 align="center">Code Collapser</h1><p align="center">
+  <img
+    src="https://raw.githubusercontent.com/aitwar90/Code-Collapser/main/aitwar.code-collapser-1.1.0/ico/code-collapser-banner.png"
+    alt="Code Collapser — banner"
+    width="100%">
+</p>
+
+<h1 align="center">Code Collapser</h1>
+
+<p align="center">
   <strong>Lekkie rozszerzenie do zwijania komentarzy i struktury kodu C# w VS Code oraz VSCodium.</strong>
-</p><p align="center">
+  <br>
   <em>Porządek w kodzie. Mniej przewijania. Więcej kontroli.</em>
 </p>
 
-![Code Collapser](ico/neonicon_mini_128.png)
-
-**Lekki system zwijania kodu i komentarzy dla C# w Visual Studio Code oraz VSCodium.**
-
-Code Collapser rozszerza natywne mechanizmy *Code Folding*, zapewniając wygodne zwijanie komentarzy, dokumentacji XML, regionów oraz struktury kodu.
-
-Został zaprojektowany z myślą o pracy z rozbudowanymi projektami C#, szczególnie w środowisku Unity i przy korzystaniu z lekkich serwerów językowych, takich jak DotRush.
-
 ---
+
+<p align="left">
+  <img
+    src="https://raw.githubusercontent.com/aitwar90/Code-Collapser/main/aitwar.code-collapser-1.1.0/ico/neonicon_mini_128.png"
+    width="76"
+    height="76"
+    align="left"
+    alt="Code Collapser icon">
+  <strong>Lekki system zwijania kodu i komentarzy dla C# w Visual Studio Code oraz VSCodium.</strong>
+  <br><br>
+  Code Collapser rozszerza natywne mechanizmy <em>Code Folding</em>, zapewniając wygodne zwijanie komentarzy, dokumentacji XML, regionów oraz struktury kodu.
+  <br><br>
+  Został zaprojektowany z myślą o pracy z rozbudowanymi projektami C#, szczególnie w środowisku Unity i przy korzystaniu z lekkich serwerów językowych, takich jak DotRush.
+</p>
+
+<br clear="left">
 
 ## ✨ Funkcje
 
@@ -102,7 +117,7 @@ Dla prawidłowego działania zalecane są następujące ustawienia VSCodium / VS
 
 Rozszerzenie można zainstalować za pomocą dołączonego instalatora.
 
-W katalogu głównym projektu wykonaj:
+W głównym katalogu repozytorium, obok pliku `install.sh`, wykonaj:
 
 ```bash
 chmod +x install.sh
