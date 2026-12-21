@@ -17,12 +17,12 @@
 
 <p align="left">
   <img
-    src="https://raw.githubusercontent.com/aitwar90/Code-Collapser/main/aitwar.code-collapser-1.1.0/ico/neonicon_mini_128.png"
-    width="76"
-    height="76"
+    src="https://raw.githubusercontent.com/aitwar90/Code-Collapser/main/aitwar.code-collapser-1.1.0/ico/neonicon_mini_64.png"
+    width="32"
+    height="32"
     align="left"
     alt="Code Collapser icon">
-  <strong>Lekki system zwijania kodu i komentarzy dla C# w Visual Studio Code oraz VSCodium.</strong>
+  <strong>  Lekki system zwijania kodu i komentarzy dla C# w Visual Studio Code oraz VSCodium.</strong>
   <br><br>
   Code Collapser rozszerza natywne mechanizmy <em>Code Folding</em>, zapewniając wygodne zwijanie komentarzy, dokumentacji XML, regionów oraz struktury kodu.
   <br><br>
