@@ -1,0 +1,8 @@
+
+{
+  "extension.displayName": "Code Collapser",
+  "extension.description": "Zwijanie komentarzy, dokumentacji XML, regionów i struktur kodu C#.",
+  "command.foldComments.title": "Zwiń: Wszystkie komentarze",
+  "command.foldEverything.title": "Zwiń: Całą strukturę kodu"
+}
+

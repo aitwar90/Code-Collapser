@@ -1,0 +1,8 @@
+
+{
+  "extension.displayName": "Code Collapser",
+  "extension.description": "Folding comments, XML documentation, regions and C# code structures.",
+  "command.foldComments.title": "Collapse: Fold All Comments",
+  "command.foldEverything.title": "Collapse: Fold Everything Possible"
+}
+
